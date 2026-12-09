@@ -1,6 +1,6 @@
 # Publicaciones listas para programar
 
-**Cómo se trabaja:** Claude prepara cada publicación (imágenes, texto, hashtags, día y hora). Antonio José la programa a mano en Metricool, con la cuenta **hola@tranquiloit.es** y la marca **Tranquilo IT**. El conector de Metricool de Claude está enlazado a otra cuenta y no se usa para este proyecto.
+**Cómo se trabaja:** Claude programa las publicaciones con el conector de Metricool (cuenta hola@tranquiloit.es, marca Tranquilo IT). Los 3 carruseles de diciembre ya están programados.
 
 **Pasos en Metricool:** Planificación → Crear publicación → marcar Instagram y TikTok → subir las imágenes en orden → pegar el texto → elegir día y hora → Programar.
 

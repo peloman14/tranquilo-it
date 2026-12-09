@@ -26,7 +26,7 @@ Este archivo reúne todo lo necesario para trabajar en el negocio. Léelo al emp
   - DMARC: `p=none`
   - Firma: Antonio José López · Tranquilo IT · +34 603555644
 - **Conectores de Claude:** Zoho Mail (correo del negocio), Gmail personal (no usar para el negocio), Metricool y Claude Docs.
-- **Metricool:** Tranquilo IT tiene su propia cuenta de Metricool (hola@tranquiloit.es, plan gratuito, 1 marca). El conector de Metricool de Claude está enlazado a la cuenta de otro proyecto (bykristhall): **no usarlo para Tranquilo IT ni tocar esa marca**. Claude prepara las publicaciones en `marketing/publicaciones.md` y Antonio José las programa a mano.
+- **Metricool:** el conector de Claude está enlazado a la cuenta hola@tranquiloit.es, marca "Tranquilo IT" (blogId 8710852), con Instagram @tranquiloit y TikTok. Claude programa directamente las publicaciones de `marketing/publicaciones.md`. Las imágenes se pasan por URL raw de GitHub. No tocar marcas de otros proyectos.
 - **Documento del plan:** https://claude.ai/artifact/LgjG9CxRMjMyQJJffC4tCW (Claude Docs): estrategia, mensajes, prospectos, calendario y contactos.
 - **Web:** publicada en https://tranquiloit.es desde el 9/12/2026. Carpeta `web/`, HTML y CSS estáticos, sin cookies ni recursos de terceros. Repositorio público peloman14/tranquilo-it; GitHub Pages la publica con `.github/workflows/pages.yml`. Ver `docs/despliegue-web.md`.
 - **Repositorio público:** no subir contraseñas, NIF, datos de clientes ni correos personales.
@@ -38,7 +38,7 @@ Este archivo reúne todo lo necesario para trabajar en el negocio. Léelo al emp
 - [ ] Alta de autónomo al cerrar el primer cliente (tarifa plana de unos 80 €/mes). No existe un límite de 10.000 € para no darse de alta; si la actividad es habitual, el alta es obligatoria.
 - [ ] Completar NIF y domicilio en `web/legal.html`.
 - [x] Cuentas de Instagram, TikTok, Perfil de Google y Metricool creadas (9/12/2026).
-- [ ] Programar en Metricool las publicaciones de `marketing/publicaciones.md`.
+- [x] Programados en Metricool los carruseles del 11/12, 13/12 y 16/12 (Instagram y TikTok).
 
 ## Captación: reglas
 1. **Correo comercial no solicitado (LSSI, art. 21):** en España está prohibido enviar publicidad por correo sin consentimiento previo, también a empresas según el criterio habitual de la AEPD, con multas de miles de euros. Por eso:
