@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-label="Tranquilo IT">
+  <!-- Icono: escudo redondeado con una onda en calma -->
+  <g transform="translate(4 6)">
+    <path d="M34 2 L62 12 V34 C62 52 50 63 34 68 C18 63 6 52 6 34 V12 Z" fill="#0F3D3E"/>
+    <path d="M16 38 C22 32 28 32 34 38 C40 44 46 44 52 38" fill="none" stroke="#5FD4C4" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="34" cy="24" r="5" fill="#5FD4C4"/>
+  </g>
+  <text x="82" y="50" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F3D3E" letter-spacing="-0.5">Tranquilo<tspan fill="#1E9E8F"> IT</tspan></text>
+</svg>
