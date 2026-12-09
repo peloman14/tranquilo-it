@@ -18,7 +18,7 @@ Este archivo reúne todo lo necesario para trabajar en el negocio. Léelo al emp
 **Servicios puntuales:** auditoría 99 € (se descuenta si contrata), puesta en marcha 300-800 €, chatbot 600-1.200 € + 79 €/mes, hora suelta 45 €. Permanencia de 3 meses y después mes a mes.
 
 ## Infraestructura
-- **Dominio:** tranquiloit.es, en DonDominio (DNS de DonDominio). Registrado el 9/12/2026, caduca el 9/12/2027. Parking todavía activo.
+- **Dominio:** tranquiloit.es, en DonDominio (DNS de DonDominio). Registrado el 9/12/2026, caduca el 9/12/2027. Parking desactivado. A en la raíz → GitHub Pages (185.199.108-111.153) y CNAME www → peloman14.github.io. Comodín y CNAME de servicios de DonDominio borrados.
 - **Correo:** hola@tranquiloit.es en Zoho Mail (centro de datos de la UE). Registros DNS ya configurados y verificados:
   - MX: mx.zoho.eu (10), mx2.zoho.eu (20), mx3.zoho.eu (50)
   - SPF: `v=spf1 include:zohomail.eu ~all`
@@ -28,11 +28,11 @@ Este archivo reúne todo lo necesario para trabajar en el negocio. Léelo al emp
 - **Conectores de Claude:** Zoho Mail (correo del negocio), Gmail personal (no usar para el negocio), Metricool y Claude Docs.
 - **Metricool:** usar solo la marca "Tranquilo IT". No tocar otras marcas de la cuenta.
 - **Documento del plan:** https://claude.ai/artifact/LgjG9CxRMjMyQJJffC4tCW (Claude Docs): estrategia, mensajes, prospectos, calendario y contactos.
-- **Web:** carpeta `web/`, HTML y CSS estáticos, sin cookies ni recursos de terceros. Repositorio público peloman14/tranquilo-it; GitHub Pages la publica con `.github/workflows/pages.yml`. Ver `docs/despliegue-web.md`.
+- **Web:** publicada en https://tranquiloit.es desde el 9/12/2026. Carpeta `web/`, HTML y CSS estáticos, sin cookies ni recursos de terceros. Repositorio público peloman14/tranquilo-it; GitHub Pages la publica con `.github/workflows/pages.yml`. Ver `docs/despliegue-web.md`.
 - **Repositorio público:** no subir contraseñas, NIF, datos de clientes ni correos personales.
 
 ## Pendientes del titular
-- [ ] Activar la verificación en dos pasos en hola@tranquiloit.es.
+- [x] Verificación en dos pasos activada en hola@tranquiloit.es (Zoho OneAuth, 9/12/2026).
 - [ ] Cambiar el nombre visible "hola" por "Antonio José López | Tranquilo IT" en Zoho (*Configuración → Enviar correo como*).
 - [ ] Prueba en mail-tester.com (nota de 9/10 o más).
 - [ ] Alta de autónomo al cerrar el primer cliente (tarifa plana de unos 80 €/mes). No existe un límite de 10.000 € para no darse de alta; si la actividad es habitual, el alta es obligatoria.
