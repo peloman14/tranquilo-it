@@ -33,8 +33,8 @@ Este archivo reúne todo lo necesario para trabajar en el negocio. Léelo al emp
 
 ## Pendientes del titular
 - [x] Verificación en dos pasos activada en hola@tranquiloit.es (Zoho OneAuth, 9/12/2026).
-- [ ] Cambiar el nombre visible "hola" por "Antonio José López | Tranquilo IT" en Zoho (*Configuración → Enviar correo como*).
-- [ ] Prueba en mail-tester.com (nota de 9/10 o más).
+- [x] Nombre visible "Antonio José López | Tranquilo IT" configurado en Zoho.
+- [x] Prueba en mail-tester.com: 10/10 (9/12/2026).
 - [ ] Alta de autónomo al cerrar el primer cliente (tarifa plana de unos 80 €/mes). No existe un límite de 10.000 € para no darse de alta; si la actividad es habitual, el alta es obligatoria.
 - [ ] Completar NIF y domicilio en `web/legal.html`.
 - [ ] Crear las cuentas de Instagram y TikTok (@tranquiloit) y añadirlas como marca nueva en Metricool.
